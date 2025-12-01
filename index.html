@@ -3,20 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>My Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 </head>
-<body class="h-screen w-full flex items-center  justify-center bg-black">
-    <div class="bg-white flex items-center justify-center rounded-sm p-6
-      h-40  
+<body class="h-full w-full">
+    <nav class="px-20 py-10 text-lg ">
+        <div>Portfolio</div>
+        <div class=" flex absolute top-10 right-20
 ">
-        <div class=" ">
-            <div><img class="h-30 w-30" src="https://img.freepik.com/premium-vector/chat-vector-icon_676179-133.jpg" alt=""></div>
+            <ul class="flex gap-5 ">
+            <li><a href="#">Home</a></li>
+            <li><a class="text-zinc-500" href="#">About</a></li>
+            <li><a  class="text-zinc-500" href="#">Contact</a></li>
+            <li><a  class="text-zinc-500" href="#">Work Together</a></li>
+            </ul>
         </div>
-        <div  class="font-mono p-6">
-           <div>ChitChat</div> 
-            <p class="text-oklch"  >You have a new message!</p>
-        </div>
-    </div>
+    </nav>
+
+    <main class=" py-10">
+        <div>
+           <div class=" px-20 lefthand heading font-bold tracking-tighter "><h1>Hello i am,</h1>
+                 <h2 class="text-7xl leading-[3.5rem]">Harmandeep.</h2></div>
+           </div>
+
+
+           <div class=" items-center flex rigt hand heading absolute gap-2 right-20 text-sm font-medium ">
+            <div><h3>[06:32pm]
+            </h3></div>
+        <div class="w-25 h-px border  tracking-tighter"></div>
+           <div><h3>Creative Front End Developer</h3></div>
+
+           </div>
+
+           <section class="img px-20">
+
+           <div class="  mt-10 ">
+
+            <img class=" w-full h-150 object-cover" src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bGFwdG9wfGVufDB8fDB8fHww" alt="">
+           </div>
+           </section>
+
+           <section class=" relative px-20 mt-40">
+
+            <img class="w-15 h-15 absolute top-0 -rotate-15 left-50" src="https://cdn3d.iconscout.com/3d/free/thumb/free-visual-studio-code-9294844-7578027.png" alt="vs code 3d img">
+
+            <img class="w-18 h-18 top-45 left-100 -rotate-35 absolute" src="https://cdn3d.iconscout.com/3d/free/thumb/free-html-5728485-4781249.png" alt="html 3d logo">
+
+            <img class="h-15 w-15 top-0 rotate-10 right-80 absolute" src="https://th.bing.com/th/id/OIP.bryDlXdsG2C0OE28TwVdxQAAAA?w=180&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="css 3d img">
+
+            <img class="h-15 w-15 rotate-40 right-135 top-45 absolute" src="data:image/webp;base64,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" alt="java script 3d img">
+
+
+            <div class="text-center ">
+                <h4 class="text-4xl tracking-tighter pt-10 font-semibold">[I desgin & build experiences]</h4>
+                <p class="mt-5 tracking-tighter px-30">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laudantium dolores vitae nobis consectetur voluptatibus optio porro quis, fugiat at eaque, animi quae exercitationem pariatur officia aliquam repellat itaque iusto doloribus! Culpa suscipit voluptatum rerum neque.</p>
+            </div>
+           </section>
+
+           <section class="mt-60 px-20 relative">
+            <div class="text-6xl gap-5 sticky mt-0 bg-white  items-center  flex">
+
+            <h5 class="tracking-tighter">2017.</h5>
+            <div class="w-40 h-0.5 bg-zinc-400  "></div>
+            <p class="text-zinc-400 tracking-tighter">The Beginning</p>
+
+            </div>
+           </section>
+
+           <section class="px-20">
+
+            <div class="flex gap-20 mt-10">
+
+            <div class=" col-1  w-1/3 ">
+                 <div class="w-full bg-zinc-200  h-130"></div>
+                 <div class="w-full mt-15 h-150 bg-zinc-200"></div>
+
+            </div>
+
+            <div class=" col-2   w-1/3 h-100 mt-35">
+                <div  class="w-full mt-15 h-150 bg-zinc-200"></div>
+                <div class="w-full mt-15 aspect-1/1 bg-zinc-200"></div>
+            </div>
+
+            <div class=" col-3 w-1/3 mt-15 h-100 ">
+                <div  class="w-full  aspect-1/1 bg-zinc-200"  ></div>
+                <div class="w-full bg-zinc-200 mt-15  h-130"></div>
+            </div>
+
+            </div>
+            
+           </section>
+
+
+            <section class="mt-60 px-20 relative">
+            <div class="text-6xl gap-5 sticky mt-0 bg-white  items-center  flex">
+
+            <h5 class="tracking-tighter">2018.</h5>
+            <div class="w-40 h-0.5 bg-zinc-400  "></div>
+            <p class="text-zinc-400 tracking-tighter">Escalation</p>
+
+            </div>
+           </section>
+
+           <section class="px-20">
+
+            <div class="flex gap-20 mt-10">
+
+            <div class=" col-1  w-1/3 ">
+                 <div class="w-full bg-zinc-200  h-130"></div>
+                 <div class="w-full mt-15 h-150 bg-zinc-200"></div>
+
+            </div>
+
+            <div class=" col-2   w-1/3 h-100 mt-35">
+                <div  class="w-full mt-15 h-150 bg-zinc-200"></div>
+                <div class="w-full mt-15 aspect-1/1 bg-zinc-200"></div>
+            </div>
+
+            <div class=" col-3 w-1/3 mt-15 h-100 ">
+                <div  class="w-full  aspect-1/1 bg-zinc-200"  ></div>
+                <div class="w-full bg-zinc-200 mt-15  h-130"></div>
+            </div>
+
+            </div>
+            
+           </section>
+
+
+           <section class="img mt-50">
+            <div class="relative">
+
+                <h5 class=" absolute font-semibold left-1/2 -translate-x-1/2 top-42 text-2xl">I am great at</h5>
+                <img  src="./assets/bgdots.png" alt="">
+                <img class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" src="./assets/tech.png" alt="">
+
+            </div>
+           </section>
+
+           <section class="px-20 mt-5">
+            <h6 class=" font-semibold tracking-tighter text-3xl
+">Client</h6>
+
+            <div class="flex items-center tracking-tighter text-7xl gap-5">
+                <p>Testimonials</p>
+                <img src="./assets/arrow.png" alt="">
+                <p>Works</p>
+            
+           </section>
+           
+
+           <section class="px-20 mt-20">
+            <div>
+                <h5 class="text-4xl font-semibold">Britannia</h5>
+
+                <div class="flex mt-0 font-semibold  items-center gap-5">
+                <p>2017</p>
+                <img class="w-20 h-5" src="./assets/arrow.png" alt="">
+                <p>Mumbai</p>
+                </div>
+                <img class=" w-full object-cover mt-5 h-100" src="https://images.unsplash.com/photo-1551280667-eb30accc2a2c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHJvc2Vlc3xlbnwwfHwwfHx8MA%3D%3D" alt="">
+            </div>
+           </section>
+
+           <section class="px-20 flex gap-90 mt-25">
+
+           
+              <div class="left hand side">
+            
+            <h6 class="text-4xl font-semibold ">Orange Splash</h6>
+
+            <div class="flex gap-3 mt-1.5">
+            <p>2022</p>
+            <img class="w-20 h-5"  src="./assets/arrow.png" alt="">
+            <p>Mumbai</p>
+
+            </div>
+
+            <div class="w-100  mt-5 bg-red-500">
+                <img src="https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdvbWFufGVufDB8fDB8fHww" alt="">
+            </div>
+
+                </div>
+
+                 
+
+                <div class="right pt-10 hand side">
+
+                    <h6 class="text-4xl font-semibold ">Orange Splash</h6>
+
+            <div class="flex gap-3 mt-1.5">
+            <p>2022</p>
+            <img class="w-20 h-5"  src="./assets/arrow.png" alt="">
+            <p>Mumbai</p>
+
+            </div>
+                       
+             <div class="w-300  mt-5 ">
+                <img src="https://images.unsplash.com/photo-1468413253725-0d5181091126?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmVhY2h8ZW58MHx8MHx8fDA%3D" alt="">
+            </div>
+                </div>
+           
+           </section>
+
+
+
+           <footer class="flex px-20 justify-between mt-30">
+            <div ><p><b>Harmandeep</b>Singh</p></div>
+            <div><p>1 Dec 2025 [12:38pm]</p></div>
+           </footer>
+    </main>
 </body>
 </html>
